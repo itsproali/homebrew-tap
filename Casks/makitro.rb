@@ -1,6 +1,6 @@
 cask "makitro" do
-  version "1.0.2"
-  sha256 "8a0b409389e9ce34c4cd5218a2ae09b866934b2a38d1c4a0f9ae531f500fdd6b"
+  version "1.1.0"
+  sha256 "98563ab8c8ceda91633ceaa63cd7e62242a1977c5f56d38c56846fc0a0880473"
 
   url "https://github.com/itsproali/makitro/releases/download/v#{version}/Makitro-#{version}.dmg"
   name "Makitro"
